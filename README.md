@@ -2,10 +2,9 @@
 
 ## Reproducible standalone build
 
-Install JDK 17 or 21, Python 3, Android SDK platform 36/build tools 35.0.0,
-and (for JNI modules) NDK 27.2.12479018/CMake 3.22.1. Set `ANDROID_HOME` or
-this checkout's untracked `local.properties`. The checked-in Gradle 9.7.1 wrapper
-is verified by its distribution SHA-256.
+Install JDK 17 or 21 and Python 3. This library's source modules are JVM-only;
+Android SDK/NDK/CMake are not required for its standalone build. The checked-in
+Gradle 9.7.1 wrapper is verified by its distribution SHA-256.
 
 ```sh
 python3 scripts/fetch-dependencies.py
@@ -106,3 +105,5 @@ The integration tests create small byte-level format fixtures and exercise the r
 ## Integration status
 
 The shared metadata capability interface is available to every `libinfini*` handler through `libinfinistream`. Sega and Nintendo ROM parsers and the Sound playlist parser use it today. Canvas, Sound decoders, Scribe readers, Vault containers, Video and Store still have format-specific APIs that are covered by their library tests; migration of each of those metadata paths into the common record contract remains incremental.
+
+[Documentation index](docs/README.md) · [Development guidance](AGENTS.md) · [License](LICENSE.md).
