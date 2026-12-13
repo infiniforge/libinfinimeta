@@ -11,3 +11,4 @@ Reusable metadata extraction and identification services.
 ## API, architecture, and implementation documentation
 
 - [README.md](../README.md) — public API overview, build instructions, and supported boundary.
+- [Original-code license scope](../LICENSE.md).
